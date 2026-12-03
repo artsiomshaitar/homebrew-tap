@@ -1,18 +1,18 @@
 class Showem < Formula
   desc "Screen studio for your agent"
   homepage "https://github.com/artsiomshaitar/showem"
-  version "0.2.2"
+  version "0.2.4"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/artsiomshaitar/showem/releases/download/v0.2.2/showem-darwin-arm64.tar.gz"
-    sha256 "3fd3cd6d4e7d5e6c231ebc2adc7ea7aff7580d25ab98842ad172ccce26f46dad"
+    url "https://github.com/artsiomshaitar/showem/releases/download/v0.2.4/showem-darwin-arm64.tar.gz"
+    sha256 "cd2ffb244cf22c2a3e5f7a34e7f045b28dff34dd2919343d33c3c47d83f230cf"
   end
   on_intel do
-    url "https://github.com/artsiomshaitar/showem/releases/download/v0.2.2/showem-darwin-x64.tar.gz"
-    sha256 "5785603ee1712a86a9643751f5446aac6f7e1f31f6519e29e1205f6deeafee06"
+    url "https://github.com/artsiomshaitar/showem/releases/download/v0.2.4/showem-darwin-x64.tar.gz"
+    sha256 "76a8c45f9736118973a420884e4c8edae281bb96ba89ff4778ef662f138691d2"
   end
 
   def install
